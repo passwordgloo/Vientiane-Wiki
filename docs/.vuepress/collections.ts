@@ -58,9 +58,18 @@ const html = defineCollection({
   sidebar: 'auto',
 })
 
+const ppt = defineCollection({
+  type: 'doc',
+  dir: 'ppt',
+  linkPrefix: '/ppt',
+  title: 'PPT学习指南',
+  sidebar: 'auto',
+})
+
 export default defineCollections([
   blog,
   aigc,
   css,
   html,
+  ppt,
 ])
