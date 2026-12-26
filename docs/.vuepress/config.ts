@@ -26,5 +26,24 @@ export default defineUserConfig({
   bundler: viteBundler(),
   shouldPrefetch: false,
 
-  theme: plumeTheme(),
+  theme: plumeTheme({
+    hostname: 'https://wiki.iglooblog.top',
+    cache:'filesystem',
+    changelog: {
+      maxCount: 10,
+      repoUrl: 'https://github.com/passwordgloo/Vientiane-Wiki',
+      commitUrlPattern: ':repo/commit/:hash',
+      issueUrlPattern: ':repo/issues/:issue',
+      tagUrlPattern: ':repo/releases/tag/:tag'
+    },
+    markdown: {
+      abbr: true,
+      annotation: true,
+      caniuse: true,
+      codeTree: true,
+      collapse: true,
+      demo: true,
+      field: true
+    }
+  }),
 })

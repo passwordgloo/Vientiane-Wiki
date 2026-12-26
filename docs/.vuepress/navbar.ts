@@ -21,6 +21,18 @@ export default defineNavbarConfig([
       }
     ]
   },
+  {
+    text: '代码',
+    icon: 'solar:chat-square-code-bold',
+    items: [
+      {
+        text: 'HTML',
+        link:'/html/',
+        icon: 'vscode-icons:file-type-html',
+        // badge: {type: 'danger', text: '待修复'}
+      }
+    ]
+  },
   { text: '标签', link: '/blog/tags/' },
   { text: '归档', link: '/blog/archives/' }
 ])
