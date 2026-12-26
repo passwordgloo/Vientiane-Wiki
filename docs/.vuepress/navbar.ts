@@ -30,7 +30,13 @@ export default defineNavbarConfig([
         link:'/html/',
         icon: 'vscode-icons:file-type-html',
         // badge: {type: 'danger', text: '待修复'}
-      }
+      },
+      {
+        text: 'CSS',
+        link:'/css/',
+        icon: 'vscode-icons:file-type-css2',
+        // badge: {type: 'warning', text: '暂缓'}
+      },
     ]
   },
   { text: '标签', link: '/blog/tags/' },

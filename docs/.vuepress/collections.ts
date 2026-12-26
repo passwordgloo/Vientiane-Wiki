@@ -42,6 +42,14 @@ const aigc = defineCollection({
   sidebar: 'auto',
 })
 
+const css = defineCollection({
+  type: 'doc',
+  dir: 'css',
+  linkPrefix: '/css',
+  title: '了解CSS',
+  sidebar: 'auto',
+})
+
 const html = defineCollection({
   type: 'doc',
   dir: 'html',
@@ -53,5 +61,6 @@ const html = defineCollection({
 export default defineCollections([
   blog,
   aigc,
+  css,
   html,
 ])
