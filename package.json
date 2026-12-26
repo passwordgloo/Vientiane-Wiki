@@ -1,7 +1,7 @@
 {
   "name": "万象维基",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "一站式收录设计、前端、AI",
   "packageManager": "pnpm@12.29.0",
   "author": "passwordgloo <passwordgloo@163.com>",
