@@ -33,17 +33,16 @@ const blog = defineCollection({
   link: '/blog/',
 })
 
-const demoDoc = defineCollection({
+const aigc = defineCollection({
+  // doc 类型，该类型带有侧边栏
   type: 'doc',
-  dir: 'demo',
-  linkPrefix: '/demo',
-  title: 'Demo',
-  sidebar: ['', 'foo', 'bar'],
-  // 根据文件结构自动生成侧边栏
-  // sidebar: 'auto',
+  dir: 'aigc',
+  linkPrefix: '/aigc',
+  title: '人工智能生成内容',
+  sidebar: 'auto',
 })
 
 export default defineCollections([
   blog,
-  demoDoc,
+  aigc,
 ])
