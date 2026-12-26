@@ -66,6 +66,14 @@ const ppt = defineCollection({
   sidebar: 'auto',
 })
 
+const ps = defineCollection({
+  type: 'doc',
+  dir: 'ps',
+  linkPrefix: '/ps',
+  title: 'PS基础入门',
+  sidebar: 'auto',
+})
+
 const sql = defineCollection({
   type: 'doc',
   dir: 'sql',
@@ -79,5 +87,6 @@ export default defineCollections([
   css,
   html,
   ppt,
+  ps,
   sql,
 ])

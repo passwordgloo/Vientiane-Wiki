@@ -38,6 +38,17 @@ export default defineNavbarConfig([
     ]
   },
   {
+    text: '设计',
+    icon: 'simple-icons:adobe',
+    items: [
+      {
+        text: 'Photoshop',
+        link: '/ps/',
+        icon: 'logos:adobe-photoshop'
+      },
+    ]
+  },
+  {
     text: '代码',
     icon: 'solar:chat-square-code-bold',
     items: [
