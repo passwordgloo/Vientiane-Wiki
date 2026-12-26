@@ -1,0 +1,29 @@
+{
+  "name": "万象维基",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "一站式收录设计、前端、AI",
+  "packageManager": "pnpm@12.29.0",
+  "author": "passwordgloo <passwordgloo@163.com>",
+  "license": "CC-BY-SA 4.0",
+  "scripts": {
+    "docs:build": "vuepress build docs --clean-cache --clean-temp",
+    "docs:dev": "vuepress dev docs",
+    "docs:dev-clean": "vuepress dev docs --clean-cache --clean-temp",
+    "docs:preview": "http-server docs/.vuepress/dist",
+    "vp-update": "pnpm dlx vp-update"
+  },
+  "devDependencies": {
+    "@vuepress/bundler-vite": "2.0.0-rc.33",
+    "commit-and-tag-version": "^13.6.2",
+    "czg": "^1.14.1",
+    "http-server": "^14.1.1",
+    "typescript": "^6.0.3",
+    "vue": "^3.5.43",
+    "vuepress": "2.0.0-rc.33",
+    "vuepress-theme-plume": "1.0.0-rc.221"
+  },
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  }
+}
