@@ -66,10 +66,18 @@ const ppt = defineCollection({
   sidebar: 'auto',
 })
 
+const sql = defineCollection({
+  type: 'doc',
+  dir: 'sql',
+  linkPrefix: '/sql',
+  title: 'sql入门',
+  sidebar: 'auto',
+})
 export default defineCollections([
   blog,
   aigc,
   css,
   html,
   ppt,
+  sql,
 ])

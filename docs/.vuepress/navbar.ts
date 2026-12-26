@@ -30,6 +30,11 @@ export default defineNavbarConfig([
         link: '/ppt/',
         icon: 'vscode-icons:file-type-powerpoint2'
       },
+      {
+        text: 'SQL',
+        link: '/sql/',
+        icon: 'vscode-icons:file-type-sql'
+      }
     ]
   },
   {
