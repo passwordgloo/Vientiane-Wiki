@@ -18,6 +18,12 @@ export default defineNavbarConfig([
         link: '/aigc/midjourney/',
         // icon: 'svg-spinners:270-ring-with-bg'
         icon:'logos:mistral-ai-icon'
+      },
+      {
+        text: 'StableDiffusion',
+        link: '/aigc/stablediffusion/',
+        // icon: 'svg-spinners:270-ring-with-bg'
+        icon:'material-icon-theme:lolcode'
       }
     ]
   },
@@ -44,7 +50,7 @@ export default defineNavbarConfig([
       {
         text: 'Photoshop',
         link: '/ps/',
-        icon: 'logos:adobe-photoshop'
+        icon: 'material-icon-theme:adobe-photoshop'
       },
     ]
   },

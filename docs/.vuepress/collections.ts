@@ -34,12 +34,12 @@ const blog = defineCollection({
 })
 
 const aigc = defineCollection({
-  // doc 类型，该类型带有侧边栏
   type: 'doc',
   dir: 'aigc',
   linkPrefix: '/aigc',
   title: '人工智能生成内容',
   sidebar: 'auto',
+  sidebarCollapsed: true, 
 })
 
 const css = defineCollection({
