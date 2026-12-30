@@ -1,0 +1,4 @@
+Sitemap: https://wiki.iglooblog.top/sitemap.xml
+
+User-agent:*
+Disallow:
