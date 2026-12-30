@@ -13,6 +13,8 @@ createTime: 2026/07/14 12:22:21
 
 目前主流浏览器是Chrome，没有之一。Edge、360浏览器都是基于Chrome内核开发的；Safari紧密绑定苹果设备；Firefox全靠谷歌广告活下去。
 
+访问[statcounter](https://gs.statcounter.com)了解现在浏览器各家市场份额
+
 浏览器地址栏输入地址后，会在服务器或者本地请求站点文档，接收到文档后，从上而下解析代码，构建DOM的结构树[+树]，每个节点反映了文档元素之间的层级关系。
 
 *[DOM]: Document Object Model
@@ -76,7 +78,3 @@ HTML文件名后缀html、htm[+htm]、shtml[+shtml]、xhtml（HTML的更严格�
 [+守]:学习期间，严格按照规范来，不做创新
 [+破]:结合实际，开始突破，构建自己的知识体系
 [+离]:形成自己体系
-
-## 练习代码
-
-访问[html练习](https://note.iglooblog.top/html)
